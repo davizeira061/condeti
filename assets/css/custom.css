@@ -1,0 +1,256 @@
+/* App-like styles for Gestão de Demandas */
+
+:root {
+  --primary-color: #007bff;
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+  --light-bg: #f8f9fa;
+  --card-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  --card-shadow-hover: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+/* Global app styling */
+body {
+  background-color: var(--light-bg) !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* Enhanced navbar */
+.navbar {
+  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+.navbar-brand {
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+
+/* App-like cards */
+.card {
+  border: none !important;
+  box-shadow: var(--card-shadow) !important;
+  transition: all 0.2s ease !important;
+  background: white !important;
+}
+
+.card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: var(--card-shadow-hover) !important;
+}
+
+/* Enhanced buttons */
+.btn {
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease !important;
+  border: none !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%) !important;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3) !important;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4) !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color) !important;
+  border: 2px solid var(--primary-color) !important;
+  background: transparent !important;
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary-color) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Status colors and badges */
+.bg-light { background-color: #ffffff !important; border-left: 4px solid #6c757d !important; }
+.bg-warning-subtle { 
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%) !important; 
+  border-left: 4px solid var(--warning-color) !important;
+}
+.bg-success-subtle { 
+  background: linear-gradient(135deg, #d1edff 0%, #a7f3d0 100%) !important; 
+  border-left: 4px solid var(--success-color) !important;
+}
+
+.badge {
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  padding: 0.5em 0.75em !important;
+  border-radius: 8px !important;
+}
+
+/* Mobile-first improvements */
+@media (max-width: 768px) {
+  body { padding-top: 80px !important; }
+  
+  .navbar {
+    padding: 1rem !important;
+    min-height: 70px;
+  }
+  
+  .navbar-brand {
+    font-size: 1.1rem !important;
+  }
+  
+  .container {
+    padding: 0 1rem !important;
+  }
+  
+  /* Mobile cards */
+  .card {
+    border-radius: 16px !important;
+    margin-bottom: 1rem !important;
+    padding: 1rem !important;
+  }
+  
+  /* Mobile buttons */
+  .btn-sm {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem !important;
+    border-radius: 10px !important;
+  }
+  
+  .btn-lg {
+    padding: 0.75rem 1.5rem !important;
+    font-size: 1rem !important;
+    border-radius: 14px !important;
+  }
+  
+  /* Mobile typography */
+  h4 {
+    font-size: 1.3rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 1rem !important;
+  }
+  
+  h5 {
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+  }
+  
+  .small, .text-muted {
+    font-size: 0.85rem !important;
+  }
+  
+  /* Mobile navbar buttons */
+  .navbar .btn-group {
+    gap: 0.5rem !important;
+  }
+  
+  .navbar .btn {
+    white-space: nowrap !important;
+  }
+}
+
+/* Touch-friendly interactions */
+@media (hover: none) and (pointer: coarse) {
+  .card:hover {
+    transform: none !important;
+  }
+  
+  .card:active {
+    transform: scale(0.98) !important;
+    transition: transform 0.1s ease !important;
+  }
+  
+  .btn:active {
+    transform: scale(0.95) !important;
+  }
+}
+
+/* Filter buttons mobile */
+@media (max-width: 576px) {
+  .btn-group {
+    display: flex !important;
+    width: 100% !important;
+  }
+  
+  .btn-group .btn {
+    flex: 1 !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 0.25rem !important;
+  }
+}
+
+/* Enhanced form inputs */
+.form-control {
+  border-radius: 12px !important;
+  border: 2px solid #e9ecef !important;
+  padding: 0.75rem 1rem !important;
+  font-size: 1rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25) !important;
+}
+
+/* Modal improvements */
+.modal-content {
+  border-radius: 20px !important;
+  border: none !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.modal-header {
+  border-bottom: 1px solid #f1f3f4 !important;
+  padding: 1.5rem !important;
+}
+
+.modal-body {
+  padding: 1.5rem !important;
+}
+
+/* Alert improvements */
+.alert {
+  border-radius: 12px !important;
+  border: none !important;
+  padding: 1rem 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* Table improvements for mobile */
+@media (max-width: 768px) {
+  .table-responsive {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+  }
+  
+  .table {
+    font-size: 0.9rem !important;
+  }
+  
+  .table th, .table td {
+    padding: 0.75rem 0.5rem !important;
+    vertical-align: middle !important;
+  }
+}
+
+/* Loading states and micro-interactions */
+.btn:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+}
+
+/* Rounded corners consistency */
+.rounded-4 { border-radius: 16px !important; }
+.rounded-3 { border-radius: 12px !important; }
+.rounded-2 { border-radius: 8px !important; }
+
+/* Footer improvements */
+footer {
+  background: white !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.1) !important;
+  margin-top: 2rem !important;
+}
