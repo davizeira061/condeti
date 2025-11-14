@@ -68,6 +68,18 @@ $flash = get_flash();
       </a>
       
       <div class="d-flex align-items-center gap-2">
+        <!-- Menu de navegação -->
+        <div class="btn-group" role="group">
+          <!--
+          <a href="/condeti/index.php" class="btn btn-outline-primary btn-sm">
+            <i class="bi bi-house me-1"></i><span class="d-none d-md-inline">Início</span>
+          </a>
+          -->
+          <a href="/condeti/dashboard.php" class="btn btn-outline-info btn-sm">
+            <i class="bi bi-graph-up me-1"></i><span class="d-none d-md-inline">Dashboard</span>
+          </a>
+        </div>
+        
         <!-- Floating Action Button style -->
         <a href="/condeti/nova_demanda.php" class="btn btn-primary btn-sm rounded-circle d-flex align-items-center justify-content-center" 
            style="width: 40px; height: 40px;" title="Nova Demanda">
